@@ -1,4 +1,11 @@
-coordinator: "localhost:20408"
+# The one coordinator is ai-legion, 192.168.13.208:20408 (Amperstrand/conwrt-bench
+# docs/labgrid-coordination.md: "One coordinator now rules them all"; exporters/ai-legion.yaml
+# already names it). The coordinator that ran on this host (localhost:20408, i.e.
+# 192.168.13.221) is retired and refuses connections since 2026-10 — on 2026-12-20 the
+# places of the embedded projects that this exporter's tokens served (microfips-*,
+# micronuts, gm65-qr-loopback, bolty's) existed on no live coordinator (conwrt-bench#194).
+# Read when the exporter (re)starts: the bench owner's step.
+coordinator: "192.168.13.208:20408"
 hostname: ai-legion-small
 resources:
   fips-daemon:
